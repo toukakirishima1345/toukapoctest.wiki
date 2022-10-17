@@ -1,0 +1,13 @@
+<div id="shopping-cart">
+
+<form action="#" method="get">
+
+h3{margin-top:0}. Your cart
+
+* Item one
+* Item two
+
+<input type="submit" value="Check Out" />
+</form>
+
+</div>
